@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Leaderboard</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Student</th>
+    <th>Score</th>
+</tr>
+
+{% for achievement in achievements %}
+
+<tr>
+    <td>{{ achievement.student.username }}</td>
+    <td>{{ achievement.score }}</td>
+</tr>
+
+{% empty %}
+
+<tr>
+    <td colspan="2">No scores available.</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

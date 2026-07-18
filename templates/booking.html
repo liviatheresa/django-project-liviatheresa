@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Book Tutor</h2>
+
+<p>Tutor: {{ tutor.first_name }} {{ tutor.last_name }}</p>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Book</button>
+</form>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Tutor Management</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>Home Tutor Management System</h1>
+    <p>Assignment Tracking & Achievement Ranking</p>
+</header>
+
+<nav>
+    <a href="/">Home</a> |
+    <a href="/register/">Register</a> |
+    <a href="/login/">Login</a> |
+    <a href="/tutors/">Tutors</a> |
+    <a href="/leaderboard/">Leaderboard</a> |
+    <a href="/logout/">Logout</a>
+
+<hr>
+</nav>
+
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<footer>
+    <p>Home Tutor Management System</p>
+    <p>Assignment Tracking & Achievement Ranking Platform</p>
+    <p>Livia Theresa © 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Available Tutors</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Book</th>
+    </tr>
+
+    {% for tutor in tutors %}
+    <tr>
+        <td>{{ tutor.user.first_name }} {{ tutor.user.last_name }}</td>
+        <td>{{ tutor.phone }}</td>
+        <td>
+            <a href="{% url 'book_tutor' tutor.user.id %}">Book</a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}
